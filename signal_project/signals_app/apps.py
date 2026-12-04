@@ -6,3 +6,4 @@ class SignalsAppConfig(AppConfig):
 
     def ready(self):
         from . import signals
+        
