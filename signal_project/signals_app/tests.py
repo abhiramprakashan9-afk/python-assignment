@@ -4,6 +4,7 @@ import threading
 from django.db import transaction
 
 class SignalTest(TestCase):
+    
     def test_sync(self):
         print("Before saving")
         Item.objects.create(name="Book")
